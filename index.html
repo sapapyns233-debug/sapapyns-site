@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>sapapyns 的小站 ｜ 学生</title>
+  <meta name="description" content="sapapyns 的个人小站——学生，现居厦门。这里放着我画的一些画，和折腾出来的小东西。">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <!-- ======================= 页头：橙红波浪 + 站标 + 导航 ======================= -->
+  <header class="hero-head" id="top">
+    <div class="hero-inner">
+      <a class="logo" href="#top" aria-label="sapapyns 的小站 · 回到顶部">
+        <svg class="logo-svg" viewBox="0 0 660 176" role="img" aria-label="sapapyns">
+          <text class="logo-text" x="316" y="116" text-anchor="middle" font-size="102" font-weight="900" letter-spacing="3" fill="#1f130d" stroke="#ffffff" stroke-width="13" stroke-linejoin="round" paint-order="stroke fill" transform="rotate(-2 316 100)">sapapyns</text>
+          <g transform="translate(560 30) rotate(10)">
+            <path d="M4 22c9-19 34-25 52-13-5 17-30 27-52 13z" fill="#ff7a45" stroke="#ffffff" stroke-width="7" stroke-linejoin="round"/>
+            <path d="M52 12l18-11-4 19 16 12-24 3z" fill="#ff7a45" stroke="#ffffff" stroke-width="7" stroke-linejoin="round"/>
+            <circle cx="18" cy="17" r="3.4" fill="#ffffff"/>
+          </g>
+          <text x="316" y="156" text-anchor="middle" font-size="22" font-weight="800" letter-spacing="2.5" fill="#ffffff" stroke="#7d1f00" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke fill" font-family="'Arial Rounded MT Bold', 'Arial Black', Arial, sans-serif">sapapyns.cn</text>
+        </svg>
+      </a>
+
+      <nav class="hero-nav" aria-label="主导航">
+        <a href="#about">关于</a>
+        <a href="#work">作品</a>
+        <a href="#guestbook">留言板</a>
+        <a href="#contact">联系方式</a>
+      </nav>
+    </div>
+
+    <svg class="hero-wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+      <path fill="#ffffff" d="M0,72 C170,96 330,112 520,106 C700,100 790,58 920,52 C1060,46 1220,82 1440,70 L1440,120 L0,120 Z"/>
+    </svg>
+  </header>
+
+  <main id="main">
+
+    <!-- ======================= 关于 ======================= -->
+    <section class="sec sec-first" id="about">
+      <div class="container">
+        <h2 class="sec-title reveal">关于我</h2>
+        <span class="sec-tri reveal" aria-hidden="true"></span>
+
+        <div class="mascot-wrap reveal">
+          <button class="ghost-btn" id="ghostBtn" type="button" aria-label="看板娘，点一下试试">
+            <img class="ghost" src="mascot.png" alt="sapapyns 的小看板娘" width="577" height="694" draggable="false">
+          </button>
+          <p class="ghost-say" id="ghostSay" aria-live="polite">点一下试试？</p>
+        </div>
+
+        <p class="about-name reveal">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c1.4-4 4.4-6 7.5-6s6.1 2 7.5 6"/></svg>
+          sapapyns
+        </p>
+        <p class="about-intro reveal">
+          我是学生，现居厦门。<br>
+          平时喜欢画画，也爱折腾各种小工具。<br>
+          有什么想说的，欢迎发邮件找我。
+        </p>
+        <p class="about-cta reveal">
+          <a class="text-link" href="#contact">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.2-4.4L16.6 4.2a1.6 1.6 0 0 1 2.2 0l1 1a1.6 1.6 0 0 1 0 2.2L8.4 18.8 4 20z"/><path d="M14.8 6l3.2 3.2"/></svg>
+            想找我聊聊，点击这里
+          </a>
+        </p>
+
+        <!-- 灰色简介卡 -->
+        <div class="card profile-card reveal">
+          <h3 class="card-title">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c1.4-4 4.4-6 7.5-6s6.1 2 7.5 6"/></svg>
+            简介
+          </h3>
+          <ul class="info-rows">
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></svg>
+              <span>sapapyns</span>
+            </li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></svg>
+              <span>身份：学生</span>
+            </li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+              <span>地点：厦门（可远程协作）</span>
+            </li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h8M18 7h2M4 12h2M12 12h8M4 17h11M21 17h0"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="12" r="2.2"/><circle cx="18" cy="17" r="2.2"/></svg>
+              <span>工具：WorkBuddy、deepseekV4.1</span>
+            </li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>
+              <span>小站启用日期：2026年12月28日</span>
+            </li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7.5l8 5.5 8-5.5"/></svg>
+              <span>联系方式：<a href="mailto:3306234383@qq.com">3306234383@qq.com</a></span>
+            </li>
+          </ul>
+
+          <ul class="sns-row" aria-label="社交账号（占位链接）">
+            <li><a class="sns sns-gh" href="#" aria-label="GitHub（占位）" title="GitHub">G</a></li>
+            <li><a class="sns sns-jike" href="#" aria-label="即刻（占位）" title="即刻">即</a></li>
+            <li><a class="sns sns-xhs" href="#" aria-label="小红书（占位）" title="小红书">红</a></li>
+            <li><a class="sns sns-weibo" href="#" aria-label="微博（占位）" title="微博">微</a></li>
+            <li>
+              <a class="sns sns-mail" href="mailto:3306234383@qq.com" aria-label="发邮件给我" title="邮件">
+                <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7.5l8 5.5 8-5.5"/></svg>
+              </a>
+            </li>
+          </ul>
+
+          <p class="card-more">其他链接及更多</p>
+          <p class="card-link">
+            <a class="text-link" href="#work">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 13.5V18a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4.5"/></svg>
+              查看精选作品
+            </a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= 作品 ======================= -->
+    <section class="sec" id="work">
+      <div class="container">
+        <h2 class="sec-title reveal">作品</h2>
+        <span class="sec-tri reveal" aria-hidden="true"></span>
+
+        <div class="work-list">
+          <article class="work-card reveal">
+            <a class="work-link" href="works/work-1.png" target="_blank" rel="noopener" aria-label="查看大图：榨汁机">
+              <figure class="work-shot">
+                <img src="works/work-1.png" alt="像素风插画：白发黄眼的少女坐在装满红色饮料的玻璃杯里">
+              </figure>
+              <div class="work-info">
+                <p class="work-meta">插画 · 像素笔触</p>
+                <h3>「榨汁机」</h3>
+                <p class="work-desc">我发现躺在榨汁机里很舒服。</p>
+              </div>
+              <span class="work-go" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg>
+              </span>
+            </a>
+          </article>
+
+          <article class="work-card reveal">
+            <a class="work-link" href="works/work-2.png" target="_blank" rel="noopener" aria-label="查看大图：行星">
+              <figure class="work-shot">
+                <img src="works/work-2.png" alt="线稿：围绕中心圆展开的行星轨道与几个小圆，左上角探出一只小生物">
+              </figure>
+              <div class="work-info">
+                <p class="work-meta">线稿 · 涂鸦</p>
+                <h3>「行星」</h3>
+                <p class="work-desc">一颗围绕巨大星球转动的普通行星。</p>
+              </div>
+              <span class="work-go" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg>
+              </span>
+            </a>
+          </article>
+
+          <article class="work-card reveal">
+            <a class="work-link" href="works/work-3.png" target="_blank" rel="noopener" aria-label="查看大图：扎啤小镇">
+              <figure class="work-shot">
+                <img src="works/work-3.png" alt="插画：画面左半是灰色的夜与月亮，右半是白色的昼与太阳，一排小人站在分界线上">
+              </figure>
+              <div class="work-info">
+                <p class="work-meta">插画 · 场景</p>
+                <h3>「扎啤小镇」</h3>
+                <p class="work-desc">在这个扎啤小镇里，所有人被分为白昼之人和黑夜之人。白昼之人在黄昏时消散，黑夜之人在黎明时消散，只有在黄昏的那一分钟双方才会同时存在。<br>在这种情况下这八个傻逼要怎么一起玩？</p>
+              </div>
+              <span class="work-go" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg>
+              </span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= 留言板（工事中） ======================= -->
+    <section class="sec" id="guestbook">
+      <div class="container">
+        <h2 class="sec-title reveal">留言板</h2>
+        <span class="sec-tri reveal" aria-hidden="true"></span>
+
+        <div class="card gb-card reveal">
+          <img class="ghost ghost-mini" src="mascot.png" alt="" aria-hidden="true" width="577" height="694" draggable="false">
+          <h3 class="gb-title">留言板 · 工事中</h3>
+          <p>这里以后是留言板！下次更新会给它接上云端数据库，到时候就能在这里留下爪印啦。现在先别填，填了也存不下来哦～</p>
+          <div class="gb-form">
+            <label class="sr-only" for="gbInput">留言内容（尚未开放）</label>
+            <input id="gbInput" type="text" placeholder="留言板还没接通，先别写啦……" disabled>
+            <button class="btn-pill" type="button" disabled>发送</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= 联系方式 ======================= -->
+    <section class="sec" id="contact">
+      <div class="container">
+        <h2 class="sec-title reveal">联系方式</h2>
+        <span class="sec-tri reveal" aria-hidden="true"></span>
+
+        <p class="contact-lead reveal">有想法？那就聊聊。</p>
+        <p class="contact-sub reveal">还在上学，不过很乐意交朋友、聊画画和各种小想法。看到邮件后会尽快回复。</p>
+        <p class="contact-actions reveal">
+          <a class="btn-pill btn-lg" href="mailto:3306234383@qq.com">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7.5l8 5.5 8-5.5"/></svg>
+            3306234383@qq.com
+          </a>
+        </p>
+        <p class="contact-note reveal">也可以在 GitHub ・ 即刻 ・ 小红书 ・ 微博 找到我（链接待补充）</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================= 页脚：白色波浪 + 橙红底 ======================= -->
+  <footer class="site-foot">
+    <div class="foot-wave-wrap" aria-hidden="true">
+      <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+        <path fill="#db3d0c" d="M0,58 C210,14 430,18 680,46 C900,70 1120,74 1440,34 L1440,90 L0,90 Z"/>
+      </svg>
+    </div>
+    <div class="foot-inner">
+      <p class="foot-brand">sapapyns 的小站</p>
+      <p class="foot-line">© <span id="year">2026</span> sapapyns · 手工编写 HTML / CSS / JS · 欢迎交换链接 ♥</p>
+    </div>
+  </footer>
+
+  <!-- 右下角回到顶部 -->
+  <button class="to-top" id="toTop" type="button" aria-label="回到顶部" title="回到顶部">
+    <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 14.5L12 7.5l7 7"/></svg>
+  </button>
+
+  <script src="main.js"></script>
+</body>
+</html>
