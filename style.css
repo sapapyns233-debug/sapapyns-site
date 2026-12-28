@@ -16,6 +16,12 @@
   --card: #f4f4f5;
   --card-hover: #efeff1;
   --white: #ffffff;
+  --bg: #ffffff;
+  --accent: var(--orange-deep);
+  --field-bg: #ffffff;
+  --field-border: #dcdce1;
+
+  color-scheme: light dark;
 
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
   --w: 680px;
@@ -39,7 +45,7 @@ html {
 
 body {
   margin: 0;
-  background: var(--white);
+  background: var(--bg);
   color: var(--ink);
   font-family: var(--font-body);
   font-size: 15px;
@@ -291,7 +297,7 @@ a {
 }
 
 .ghost-say.pop {
-  color: var(--orange-deep);
+  color: var(--accent);
   animation: sayPop 0.4s var(--ease);
 }
 
@@ -346,7 +352,7 @@ a {
   gap: 5px;
   padding-bottom: 2px;
   border-bottom: 1.5px dashed transparent;
-  color: var(--orange-deep);
+  color: var(--accent);
   font-size: 14.5px;
   font-weight: 700;
   letter-spacing: 0.02em;
@@ -427,7 +433,7 @@ a {
 }
 
 .info-rows a:hover {
-  color: var(--orange-deep);
+  color: var(--accent);
 }
 
 .sns-row {
@@ -536,7 +542,7 @@ a {
 
 .work-meta {
   margin: 0 0 4px;
-  color: var(--orange-deep);
+  color: var(--accent);
   font-family: var(--font-round);
   font-size: 12.5px;
   font-weight: 700;
@@ -555,7 +561,7 @@ a {
 }
 
 .work-card:hover .work-info h3 {
-  color: var(--orange-deep);
+  color: var(--accent);
 }
 
 .work-desc {
@@ -591,7 +597,7 @@ a {
 
 .skill + .skill {
   padding-top: 20px;
-  border-top: 1.5px dashed #dcdce1;
+  border-top: 1.5px dashed var(--line);
 }
 
 .skill-top {
@@ -630,7 +636,7 @@ a {
   width: 9px;
   height: 9px;
   border-radius: 50%;
-  background: #d8d8dd;
+  background: var(--line);
 }
 
 .dots i.on {
@@ -638,7 +644,7 @@ a {
 }
 
 .dots i.half {
-  background: linear-gradient(90deg, var(--orange) 50%, #d8d8dd 50%);
+  background: linear-gradient(90deg, var(--orange) 50%, var(--line) 50%);
 }
 
 .skill > p {
@@ -658,10 +664,10 @@ a {
 
 .tags li {
   padding: 3px 12px;
-  border: 1px solid #e1e1e6;
+  border: 1px solid var(--line);
   border-radius: 999px;
-  background: #fff;
-  color: #55565f;
+  background: var(--field-bg);
+  color: var(--ink-soft);
   font-size: 12.5px;
   font-weight: 600;
   line-height: 1.6;
@@ -699,7 +705,7 @@ a {
 }
 
 .xp-year {
-  color: var(--orange-deep);
+  color: var(--accent);
   font-family: var(--font-round);
   font-size: 14.5px;
   font-weight: 800;
@@ -732,7 +738,7 @@ a {
   padding: 1px 9px;
   border-radius: 999px;
   background: var(--orange-soft);
-  color: var(--orange-deep);
+  color: var(--accent);
   font-family: var(--font-round);
   font-size: 10.5px;
   font-weight: 700;
@@ -786,9 +792,9 @@ a {
   min-width: 0;
   height: 44px;
   padding: 0 18px;
-  border: 1.5px solid #dcdce1;
+  border: 1.5px solid var(--field-border);
   border-radius: 999px;
-  background: #fff;
+  background: var(--field-bg);
   color: var(--ink);
   font-family: inherit;
   font-size: 14px;
@@ -1061,5 +1067,63 @@ a {
   .js .reveal {
     opacity: 1;
     transform: none;
+  }
+}
+
+/* ---------- 19. 深色模式（跟随系统偏好） ---------- */
+.hero-wave path {
+  fill: var(--bg);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14110f;
+    --ink: #f4eee7;
+    --ink-soft: #bdb5ac;
+    --ink-faint: #8f867d;
+    --line: #2e2926;
+    --card: #1e1a17;
+    --card-hover: #27221e;
+    --orange-soft: #3b1d11;
+    --accent: #ff8f63;
+    --field-bg: #1a1614;
+    --field-border: #3c3530;
+  }
+
+  /* 看板娘：透明底黑线稿，深色底上几乎看不见 → 反相成暖白线稿 */
+  .ghost {
+    filter: invert(1) brightness(1.04);
+  }
+
+  .ghost-btn:hover .ghost {
+    filter: invert(1) brightness(1.04) drop-shadow(0 10px 16px rgba(0, 0, 0, 0.55));
+  }
+
+  /* 强调色在深底上提亮，保证图标与文字链接的对比度 */
+  .icon {
+    stroke: var(--accent);
+  }
+
+  .work-go {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+
+  .work-card:hover .work-go {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #2a1206;
+  }
+
+  .text-link:hover {
+    color: #ffb594;
+  }
+
+  .sns-gh {
+    background: #3d444d;
+  }
+
+  .to-top {
+    box-shadow: 0 10px 22px -8px rgba(0, 0, 0, 0.6);
   }
 }
